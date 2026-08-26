@@ -36,5 +36,4 @@ Junior MERN Stack Developer & Computer Science Student passionate about creating
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=humayranuha0&show_icons=true&theme=tokyonight" alt="Humayra's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=humayranuha0&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
